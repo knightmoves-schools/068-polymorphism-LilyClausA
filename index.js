@@ -26,11 +26,11 @@ function listen(animals) {
     let sounds = [];
 
     animals.forEach(animal => {
-        call (animal instanceof Cat) {
+        if (animal instanceof Cat) {
             sounds.push(animal.say());
-        } else call (animal instanceof Dog) {
+        } else if (animal instanceof Dog) {
             sounds.push(animal.say());
-        } else call (animal instanceof Bird) {
+        } else if (animal instanceof Bird) {
             sounds.push(animal.say());
         }
     });
