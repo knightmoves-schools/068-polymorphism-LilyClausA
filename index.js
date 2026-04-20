@@ -5,13 +5,13 @@ class Cat {
 }
 
 class Dog {
-    talk() {
+    say() {
         return 'woof';
     }
 }
 
 class Bird {
-    sing() {
+    say() {
         return 'chirp';
     }
 }
@@ -26,12 +26,12 @@ function listen(animals) {
     let sounds = [];
 
     animals.forEach(animal => {
-        if (animal instanceof Cat) {
+        call (animal instanceof Cat) {
             sounds.push(animal.say());
-        } else if (animal instanceof Dog) {
-            sounds.push(animal.talk());
-        } else if (animal instanceof Bird) {
-            sounds.push(animal.sing());
+        } else call (animal instanceof Dog) {
+            sounds.push(animal.say());
+        } else call (animal instanceof Bird) {
+            sounds.push(animal.say());
         }
     });
 
